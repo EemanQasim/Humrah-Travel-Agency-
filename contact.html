@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Humrah Travel</title>
+<meta name="description" content="Get in touch with Humrah to start planning your next trip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand"><span class="mark">✦</span> Humrah <span class="tagline">/ travel companion</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Plan my trip</a>
+    <button class="nav-toggle" aria-expanded="false">Menu</button>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+    <p class="eyebrow">Reply within 1 business day</p>
+    <h1>Let's start with where you're headed.</h1>
+    <p>Send a few lines about the trip in mind — dates, rough budget, how many people. A planner will follow up with a real route and price.</p>
+  </div>
+</section>
+
+<section class="contact-main">
+  <div class="wrap form-grid">
+
+    <form id="contact-form">
+      <div class="field-row">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="phone">Phone / WhatsApp</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="field">
+          <label for="destination">Destination of interest</label>
+          <select id="destination" name="destination">
+            <option>Hunza &amp; Nagar Valleys</option>
+            <option>Skardu &amp; Deosai Plains</option>
+            <option>Swat Valley</option>
+            <option>Istanbul &amp; Cappadocia</option>
+            <option>Bali, Indonesia</option>
+            <option>Not sure yet — open to suggestions</option>
+          </select>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="dates">Travel dates</label>
+          <input type="text" id="dates" name="dates" placeholder="e.g. mid-September, flexible">
+        </div>
+        <div class="field">
+          <label for="travellers">Number of travellers</label>
+          <input type="number" id="travellers" name="travellers" min="1" placeholder="2">
+        </div>
+      </div>
+      <div class="field">
+        <label for="message">Tell us about the trip</label>
+        <textarea id="message" name="message" placeholder="Pace, interests, budget range, anything you already know you want."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send message →</button>
+      <p id="form-note" style="display:none; margin-top:16px; color:var(--teal); font-size:14px;"></p>
+    </form>
+
+    <aside class="contact-info-card">
+      <h3>Reach us directly</h3>
+      <div class="item">
+        <p class="eyebrow">Phone &amp; WhatsApp</p>
+        <p>+92 42 3512 3456</p>
+      </div>
+      <div class="item">
+        <p class="eyebrow">Email</p>
+        <p>hello@humrah.travel</p>
+      </div>
+      <div class="item">
+        <p class="eyebrow">Studio</p>
+        <p>14-C, Gulberg III, Lahore, Pakistan</p>
+      </div>
+      <div class="item">
+        <p class="eyebrow">Hours</p>
+        <p>Monday – Saturday, 10am – 7pm PKT</p>
+      </div>
+      <div class="map-slot img-slot">
+        <img src="images/location.png" alt="Map of Humrah studio location, Gulberg III, Lahore">
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Before you write in</h2>
+      <p class="desc">A few things travellers usually ask first.</p>
+    </div>
+    <div class="grid-2">
+      <div class="feature" style="border-top-color:var(--line);">
+        <h3>How far ahead should I book?</h3>
+        <p>Domestic routes can often be arranged within a week. International packages are smoother with 4–6 weeks' notice for visas and flights.</p>
+      </div>
+      <div class="feature" style="border-top-color:var(--line);">
+        <h3>Can you build a custom itinerary?</h3>
+        <p>Yes — most of what we plan isn't on the website at all. Tell us the brief and we'll map it from scratch.</p>
+      </div>
+      <div class="feature" style="border-top-color:var(--line);">
+        <h3>What's included in the price?</h3>
+        <p>Stays, private transport, permits and a local companion are always included. Flights and personal spending are quoted separately.</p>
+      </div>
+      <div class="feature" style="border-top-color:var(--line);">
+        <h3>Do you handle solo travellers?</h3>
+        <p>Often. Solo trips are quoted individually since group transport costs are shared differently — ask and we'll work out a fair number.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">✦ Humrah</a>
+        <p>A small travel studio building tailor-made journeys across Pakistan and beyond, one fellow-traveller at a time.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="WhatsApp:+92 302 4220434">+92 42 3512 3456</a></li>
+          <li><a href="mailto:hello@humrah.travel">hello@humrah.travel</a></li>
+          <li><a href="contact.html">Lahore, Pakistan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Humrah Travel Co.
+        Made by Eeman.
+      </span>
+      <span>Designed for the journey, not the booking.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
